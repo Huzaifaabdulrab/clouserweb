@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clouser | Industrial B2B Solutions</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+            body: ['Roboto', 'Inter', 'system-ui', 'Arial', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a'
+            },
+            ink: '#0f172a',
+            slate: {
+              25: '#f8fafc'
+            },
+            accent: '#00b3a7'
+          },
+          boxShadow: {
+            soft: '0 6px 24px rgba(15, 23, 42, 0.06)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="font-body text-slate-700 antialiased bg-white">
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-3">
+          <!-- If you have a local logo file, replace the span with an <img> tag -->
+          <!-- <img src="assets/logo.png" alt="Clouser" class="h-8 w-auto"> -->
+          <span class="text-ink text-lg sm:text-xl font-semibold tracking-tight">Clouser</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#services" class="hover:text-ink">Industries</a>
+          <a href="#about" class="hover:text-ink">About</a>
+          <a href="#clients" class="hover:text-ink">Clients</a>
+          <a href="#contact" class="hover:text-ink">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex px-4 py-2 rounded-md bg-brand-600 text-white font-medium hover:bg-brand-700 transition">Request a Quote</a>
+          <button id="menuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-md border border-slate-300 text-slate-600 hover:bg-slate-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="px-4 py-3 space-y-2 text-sm">
+        <a href="#services" class="block py-2">Industries</a>
+        <a href="#about" class="block py-2">About</a>
+        <a href="#clients" class="block py-2">Clients</a>
+        <a href="#contact" class="block py-2">Contact</a>
+        <a href="#contact" class="mt-2 inline-flex px-4 py-2 rounded-md bg-brand-600 text-white font-medium hover:bg-brand-700 transition">Request a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-slate-25 to-white"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center py-16 sm:py-20 lg:py-24">
+        <div>
+          <h1 class="text-ink text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight">
+            Industrial Solutions. Uncompromising Reliability.
+          </h1>
+          <p class="mt-5 text-slate-600 text-base sm:text-lg leading-relaxed">
+            Clouser partners with manufacturers, contractors, and enterprises to deliver premium industrial products and application expertise across key sectors.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-brand-700 text-white font-medium hover:bg-brand-800 transition shadow-soft">Request a Quote</a>
+            <a href="#services" class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-slate-300 text-ink font-medium hover:bg-slate-50 transition">Explore Industries</a>
+          </div>
+          <div class="mt-8 flex items-center gap-6 text-sm text-slate-500">
+            <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-accent"></span> ISO-grade suppliers</div>
+            <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-brand-600"></span> National distribution</div>
+          </div>
+        </div>
+        <div>
+          <!-- Replace with a company/industrial image. Using Unsplash placeholder -->
+          <div class="relative aspect-[16/10] rounded-xl overflow-hidden shadow-soft ring-1 ring-slate-200">
+            <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=80&w=1600&auto=format&fit=crop" alt="Industrial manufacturing" class="h-full w-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-tr from-ink/10 via-transparent to-transparent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Industries -->
+  <section id="services" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-ink text-2xl sm:text-3xl font-bold tracking-tight">Industries We Serve</h2>
+          <p class="mt-2 text-slate-600">Focused expertise across demanding environments.</p>
+        </div>
+        <a href="#contact" class="hidden sm:inline-flex px-4 py-2 rounded-md border border-slate-300 text-ink hover:bg-slate-50">Talk to a Specialist</a>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Card -->
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M2.25 13.5l8.955-8.955a.75.75 0 011.06 0L21.22 13.5m-18.97 0V21a.75.75 0 00.75.75H9.75V15h4.5v6.75h6.75a.75.75 0 00.75-.75v-7.5"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">Construction & Infrastructure</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">High-performance products for heavy-duty applications and field reliability.</p>
+        </article>
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M3 7.5h18M3 12h18M3 16.5h18"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">Manufacturing</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">Precision solutions to keep production lines moving safely and efficiently.</p>
+        </article>
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M4.5 6.75h15v10.5a2.25 2.25 0 01-2.25 2.25h-10.5A2.25 2.25 0 014.5 17.25V6.75z"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">Utilities & Energy</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">Durable components for critical infrastructure and harsh environments.</p>
+        </article>
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M12 2.25a9.75 9.75 0 019.75 9.75H2.25A9.75 9.75 0 0112 2.25z"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">Aerospace & Defense</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">Quality and compliance for mission-critical operations.</p>
+        </article>
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M12 3.75l8.25 4.5v7.5L12 20.25 3.75 15.75v-7.5L12 3.75z"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">OEM & MRO</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">Sourcing, kitting, and technical support tailored to your workflow.</p>
+        </article>
+        <article class="group rounded-xl border border-slate-200 p-6 hover:shadow-soft transition bg-white">
+          <div class="flex items-center gap-4">
+            <div class="h-12 w-12 rounded-lg bg-brand-50 text-brand-700 grid place-content-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-6 w-6"><path d="M8.25 4.5h7.5M3 9.75h18M6.75 15h10.5M9 19.5h6"/></svg>
+            </div>
+            <h3 class="text-ink font-semibold text-lg">Safety & Compliance</h3>
+          </div>
+          <p class="mt-4 text-slate-600 text-sm">Trusted products that meet rigorous standards and audits.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 sm:py-20 bg-slate-25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="order-2 lg:order-1">
+          <h2 class="text-ink text-2xl sm:text-3xl font-bold tracking-tight">About Clouser</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            For decades, Clouser has supplied industrial-grade products and technical expertise to organizations across North America. Our team combines application knowledge with a premium supplier network to deliver what you need—on time and to spec.
+          </p>
+          <ul class="mt-6 space-y-3 text-slate-700">
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Manufacturer partnerships with proven track records</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Technical support from quoting through delivery</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Customer-first service and long-term relationships</li>
+          </ul>
+        </div>
+        <div class="order-1 lg:order-2">
+          <div class="relative aspect-[4/3] rounded-xl overflow-hidden shadow-soft ring-1 ring-slate-200 bg-white">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1400&auto=format&fit=crop" alt="Warehouse and logistics" class="h-full w-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-tr from-ink/10 via-transparent to-transparent"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients / Testimonials -->
+  <section id="clients" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-ink text-2xl sm:text-3xl font-bold tracking-tight">Trusted by Industry Leaders</h2>
+          <p class="mt-2 text-slate-600">Selected testimonials and client logos.</p>
+        </div>
+        <div class="hidden sm:flex items-center gap-2">
+          <button id="prevTestimonial" class="p-2 rounded-md border border-slate-300 hover:bg-slate-50" aria-label="Previous testimonial">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+          </button>
+          <button id="nextTestimonial" class="p-2 rounded-md border border-slate-300 hover:bg-slate-50" aria-label="Next testimonial">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="w-5 h-5"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-8 items-stretch">
+        <!-- Slider -->
+        <div class="relative rounded-xl border border-slate-200 p-6 bg-white shadow-soft">
+          <div id="testimonialSlides" class="overflow-hidden">
+            <div class="whitespace-nowrap transition-transform duration-500" style="transform: translateX(0%);">
+              <div class="inline-block align-top w-full pr-4">
+                <blockquote class="text-lg text-ink leading-relaxed">“Clouser has been a dependable partner for our multi-site rollout. Their team responds fast and delivers quality, every time.”</blockquote>
+                <div class="mt-4 text-sm text-slate-500">Operations Manager, National Contractor</div>
+              </div>
+              <div class="inline-block align-top w-full pr-4">
+                <blockquote class="text-lg text-ink leading-relaxed">“Technical support from quoting to delivery made the difference on a critical project timeline.”</blockquote>
+                <div class="mt-4 text-sm text-slate-500">Procurement Lead, Manufacturing</div>
+              </div>
+              <div class="inline-block align-top w-full pr-4">
+                <blockquote class="text-lg text-ink leading-relaxed">“Reliable products, professional service, and great communication.”</blockquote>
+                <div class="mt-4 text-sm text-slate-500">Facilities Director, Utilities</div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 flex sm:hidden items-center gap-2">
+            <button id="prevTestimonialSm" class="p-2 rounded-md border border-slate-300 hover:bg-slate-50" aria-label="Previous testimonial">Prev</button>
+            <button id="nextTestimonialSm" class="p-2 rounded-md border border-slate-300 hover:bg-slate-50" aria-label="Next testimonial">Next</button>
+          </div>
+        </div>
+
+        <!-- Logos grid (replace with client logos if available) -->
+        <div class="grid grid-cols-3 sm:grid-cols-4 gap-6 content-center">
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client A</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client B</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client C</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client D</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client E</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client F</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client G</div>
+          <div class="h-12 grayscale opacity-70 hover:opacity-100 transition grid place-content-center text-sm">Client H</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="py-16 sm:py-20 bg-gradient-to-b from-white to-slate-25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-slate-200 p-8 sm:p-12 bg-white shadow-soft">
+        <div class="grid lg:grid-cols-3 gap-10 items-center">
+          <div class="lg:col-span-2">
+            <h2 class="text-ink text-2xl sm:text-3xl font-bold tracking-tight">Ready to get started?</h2>
+            <p class="mt-3 text-slate-600">Tell us about your project or request a quote. Our team will respond promptly.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="mailto:info@shur-sales.com" class="inline-flex items-center justify-center px-5 py-3 rounded-md bg-brand-700 text-white font-medium hover:bg-brand-800 transition">Get in Touch</a>
+              <a href="#" class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-slate-300 text-ink font-medium hover:bg-slate-50 transition">Request a Quote</a>
+            </div>
+          </div>
+          <form class="space-y-4">
+            <div>
+              <label for="name" class="block text-sm font-medium text-slate-700">Name</label>
+              <input id="name" type="text" class="mt-1 block w-full rounded-md border-slate-300 focus:border-brand-600 focus:ring-brand-600" placeholder="Your full name" />
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+              <input id="email" type="email" class="mt-1 block w-full rounded-md border-slate-300 focus:border-brand-600 focus:ring-brand-600" placeholder="you@company.com" />
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-slate-700">Message</label>
+              <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-slate-300 focus:border-brand-600 focus:ring-brand-600" placeholder="How can we help?"></textarea>
+            </div>
+            <button type="button" class="w-full inline-flex items-center justify-center px-4 py-2 rounded-md bg-ink text-white font-medium hover:bg-slate-900 transition">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div class="md:col-span-2">
+          <div class="text-ink text-lg font-semibold">Clouser</div>
+          <p class="mt-3 text-sm text-slate-600 max-w-md">Premium industrial B2B products and expertise for construction, manufacturing, utilities, and more.</p>
+          <div class="mt-4 text-sm text-slate-600">
+            <a href="mailto:info@shur-sales.com" class="hover:text-ink">info@shur-sales.com</a>
+          </div>
+        </div>
+        <div>
+          <div class="font-semibold text-ink mb-3">Quick Links</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="hover:text-ink">Industries</a></li>
+            <li><a href="#about" class="hover:text-ink">About</a></li>
+            <li><a href="#clients" class="hover:text-ink">Clients</a></li>
+            <li><a href="#contact" class="hover:text-ink">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold text-ink mb-3">Follow</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-ink">LinkedIn</a></li>
+            <li><a href="#" class="hover:text-ink">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-slate-200 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-3">
+        <div>© <span id="year"></span> Clouser. All rights reserved.</div>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-ink">Privacy</a>
+          <a href="#" class="hover:text-ink">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    }
+
+    // Testimonials slider (vanilla, simple)
+    const track = document.querySelector('#testimonialSlides > div');
+    const slides = track ? track.children.length : 0;
+    let index = 0;
+
+    function updateSlide() {
+      if (!track) return;
+      const x = -index * 100;
+      track.style.transform = `translateX(${x}%)`;
+    }
+
+    function next() {
+      index = (index + 1) % slides;
+      updateSlide();
+    }
+    function prev() {
+      index = (index - 1 + slides) % slides;
+      updateSlide();
+    }
+
+    const nextBtn = document.getElementById('nextTestimonial');
+    const prevBtn = document.getElementById('prevTestimonial');
+    const nextBtnSm = document.getElementById('nextTestimonialSm');
+    const prevBtnSm = document.getElementById('prevTestimonialSm');
+    nextBtn && nextBtn.addEventListener('click', next);
+    prevBtn && prevBtn.addEventListener('click', prev);
+    nextBtnSm && nextBtnSm.addEventListener('click', next);
+    prevBtnSm && prevBtnSm.addEventListener('click', prev);
+
+    // Auto-rotate every 6s
+    setInterval(next, 6000);
+
+    // Year
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

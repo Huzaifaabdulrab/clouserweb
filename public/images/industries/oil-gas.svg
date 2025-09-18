@@ -1,0 +1,21 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oil and Gas abstract">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.3"/>
+    </linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="120" cy="120" r="160" fill="url(#a)" filter="url(#b)"/>
+  <circle cx="700" cy="90" r="140" fill="url(#a)" filter="url(#b)"/>
+  <circle cx="200" cy="520" r="120" fill="url(#a)" filter="url(#b)"/>
+  <g opacity="0.2" stroke="#475569">
+    <path d="M0,460 C200,430 300,420 600,430 C700,435 760,450 800,445" fill="none"/>
+    <path d="M0,500 C240,470 340,460 600,470 C700,475 760,490 800,485" fill="none"/>
+  </g>
+</svg>
