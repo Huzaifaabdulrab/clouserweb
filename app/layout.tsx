@@ -193,7 +193,7 @@ export default function RootLayout({
         </div>
 
         {/* Scroll progress indicator */}
-        <ScrollProgress />
+        {/* <ScrollProgress /> */}
         <RouteEffect>
           <AccessibilityProvider>
             {children}

@@ -44,7 +44,7 @@ export default function SmoothScroll() {
         width: 0%;
         height: 3px;
         ////background: linear-gradient(90deg, #2563eb, #06b6d4);
-      background: linear-gradient(90deg, #8B0000, #FB8C00);
+      background: linear-gradient(90deg, #1f6b64, #33aba3);
         z-index: 9999;
         transition: width 0.1s ease;
       `
